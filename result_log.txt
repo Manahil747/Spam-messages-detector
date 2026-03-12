@@ -1,0 +1,78 @@
+Message: Come to mahal bus stop.. &lt;DECIMAL&gt;,,,
+Prediction: 0 | Confidence: 2.42%
+
+Message: Thanks for your ringtone order, reference number X29. Your mobile will be charged 4.50. Should your tone not arrive please call customer services 09065989180",,,
+Prediction: 1 | Confidence: 81.27%
+
+Message: No plm i will come da. On the way.,,,
+Prediction: 0 | Confidence: 1.25%
+
+Message: SIX chances to win CASH! From 100 to 20,000 pounds txt> CSH11 and send to 87575. Cost 150p/day, 6days, 16+ TsandCs apply Reply HL 4 info",,,
+Prediction: 1 | Confidence: 81.15%
+
+Message: Sorry da thangam.it's my mistake.,,,
+Prediction: 0 | Confidence: 1.98%
+
+Message: Its like that hotel dusk game i think. You solve puzzles in a area thing,,
+Prediction: 0 | Confidence: 4.36%
+
+Message: ,Oh k...i'm watching here:),,,
+Prediction: 0 | Confidence: 2.7%
+
+Message: Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's,,,
+Prediction: 1 | Confidence: 91.23%
+
+Message: Had your mobile 11 months or more? U R entitled to Update to the latest colour mobiles with camera for Free! Call The Mobile Update Co FREE on 08002986030,,,
+Prediction: 1 | Confidence: 85.34%
+
+Message: spam,Had your mobile 11 months or more? U R entitled to Update to the latest colour mobiles with camera for Free! Call The Mobile Update Co FREE on 08002986030,,,
+Prediction: 1 | Confidence: 85.34%
+
+Message: I'm gonna be home soon and i don't want to talk about this stuff anymore tonight, k? I've cried enough today.
+Prediction: 0 | Confidence: 0.3%
+
+Message: Fine if that��s the way u feel. That��s the way its gota b
+Prediction: 0 | Confidence: 1.22%
+
+Message: So �_ pay first lar... Then when is da stock comin...,
+Prediction: 0 | Confidence: 1.52%
+
+Message: Is that seriously how you spell his name?
+Prediction: 0 | Confidence: 6.64%
+
+Message: Is that seriously how you spell his name?
+Prediction: 0 | Confidence: 6.64%
+
+Message: Oh k...i'm watching here:)
+Prediction: 0 | Confidence: 2.7%
+
+Message: Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's,,,
+Prediction: 1 | Confidence: 91.23%
+
+Message: Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's,,,
+Prediction: 1 | Confidence: 91.23%
+
+Message: Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's,,,
+Prediction: 1 | Confidence: 91.23%
+
+Message: Armand says get your ass over to epsilon,
+Prediction: 0 | Confidence: 3.93%
+
+Message: Had your contract mobile 11 Mnths? Latest Motorola, Nokia etc. all FREE! Double Mins & Text on Orange tariffs. TEXT YES for callback, no to remove from records.
+Prediction: 1 | Confidence: 86.8%
+
+Message: Cool, what time you think you can get here?"
+Prediction: 0 | Confidence: 1.28%
+
+Message: Nt joking seriously i told,,
+Prediction: 0 | Confidence: 3.25%
+
+Message: Santa Calling! Would your little ones like a call from Santa Xmas eve? Call 09058094583 to book your time.
+Prediction: 0 | Confidence: 15.87%
+
+Message: Santa Calling! Would your little ones like a call from Santa Xmas eve? Call 09058094583 to book your time.,,,
+Prediction: 0 | Confidence: 15.87%
+
+Message: Santa Calling! Would your little ones like a call from Santa Xmas eve? Call 09058094583 to book your time.,,,
+Prediction: 0 | Confidence: 15.87%
+
